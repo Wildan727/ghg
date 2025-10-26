@@ -33,5 +33,5 @@ https://drive.google.com/drive/folders/10My06m4CN1RnzjPivwItplztqJ1Llu3u?usp=sha
 
 | No | Keterangan | Gambar |
 |----|-------------|--------|
-| 1  | Daun Nangka | ![Images](result/daun%20nangka.png) |
-| 2  | Daun Sirih | ![Images](result/daun%20sirih.png) |
+| 1  | Daun Nangka | ![Images](result/daunnangka.png) |
+| 2  | Daun Sirih | ![Images](result/daunsirih.png) |
